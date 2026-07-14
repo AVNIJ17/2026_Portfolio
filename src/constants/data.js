@@ -14,7 +14,7 @@ export const profile = {
   github: 'https://github.com/AVNIJ17',
   behance: 'https://www.behance.net/avnijain56',
   dribbble: 'https://dribbble.com/PLACEHOLDER_DRIBBBLE',
-  resumeUrl: '/resume-placeholder.pdf',
+  resumeUrl: '/CV_Avni Jain.pdf',
   photo: '/avni-photo-placeholder.jpg',
 }
 
