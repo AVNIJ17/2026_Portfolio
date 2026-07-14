@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://avnijain.dev/</loc>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://avnijain.dev/case-study/ai-grocery-app</loc>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://avnijain.dev/work/realtime-chat-app</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://avnijain.dev/work/design-system-toolkit</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://avnijain.dev/work/fintrack-dashboard</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://avnijain.dev/work/wanderlist-travel-planner</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://avnijain.dev/work/accessible-form-kit</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://avnijain.dev/work/devnotes-markdown-editor</loc>
+    <priority>0.6</priority>
+  </url>
+</urlset>
